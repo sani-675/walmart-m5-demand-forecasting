@@ -1,0 +1,47 @@
+feature,meaning
+lag_1,Units 1 days before origin + 1.
+lag_7,Units 7 days before origin + 1.
+lag_14,Units 14 days before origin + 1.
+lag_28,Units 28 days before origin + 1.
+lag_56,Units 56 days before origin + 1.
+mean_7,mean over the last 7 observed days inclusive.
+sd_7,sd over the last 7 observed days inclusive.
+min_7,min over the last 7 observed days inclusive.
+max_7,max over the last 7 observed days inclusive.
+mean_28,mean over the last 28 observed days inclusive.
+sd_28,sd over the last 28 observed days inclusive.
+min_28,min over the last 28 observed days inclusive.
+max_28,max over the last 28 observed days inclusive.
+mean_56,mean over the last 56 observed days inclusive.
+sd_56,sd over the last 56 observed days inclusive.
+min_56,min over the last 56 observed days inclusive.
+max_56,max over the last 56 observed days inclusive.
+known_price,"Last observed quote, carried to the forecast date."
+price_week_ago,Quote seven days before the origin.
+price_change,Last quote minus price_week_ago.
+avg_price,Mean of observed daily quotes through origin.
+relative_price,Last quote / historical mean quote.
+price_sd,Standard deviation of observed daily quotes.
+historical_mean,Mean daily series sales through origin.
+zero_share_28,Fraction of preceding 28 days without a sale.
+avg_demand_interval,Observed days / positive-demand days.
+rolling_cv,28-day standard deviation / mean.
+trend,7-day mean minus 28-day mean.
+item_id,Known item/store membership or scheduled event category; fixed vocabulary.
+dept_id,Known item/store membership or scheduled event category; fixed vocabulary.
+cat_id,Known item/store membership or scheduled event category; fixed vocabulary.
+store_id,Known item/store membership or scheduled event category; fixed vocabulary.
+state_id,Known item/store membership or scheduled event category; fixed vocabulary.
+dow,Calendar attribute of the known target date.
+month_day,Calendar attribute of the known target date.
+week,Calendar attribute of the known target date.
+month,Calendar attribute of the known target date.
+quarter,Calendar attribute of the known target date.
+year,Calendar attribute of the known target date.
+weekend,Calendar attribute of the known target date.
+holiday,"Any listed event (proxy, not just public holidays)."
+event_type,Known item/store membership or scheduled event category; fixed vocabulary.
+event_type_2,Known item/store membership or scheduled event category; fixed vocabulary.
+snap,Scheduled SNAP flag of this store's state.
+horizon,"Days ahead, from 1 to 28."
+aligned_lag28,Same target weekday four weeks earlier.

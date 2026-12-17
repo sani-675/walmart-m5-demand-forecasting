@@ -1,0 +1,26 @@
+# Local M5 inputs and everything created by notebook runs
+/data/*
+!/data/README.md
+calendar.csv
+sales_train_validation.csv
+sales_train_evaluation.csv
+sample_submission.csv
+sell_prices.csv
+*.duckdb*
+*.parquet
+*.joblib
+*.pkl
+*.zip
+# Python, Jupyter and local configuration
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*

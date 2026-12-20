@@ -1,6 +1,6 @@
 # Retail demand forecasting and inventory optimization
 
-**Muhammad Usman · MS Data Science · Walmart M5**
+**Muhammad Sanan · MS Data Science · Walmart M5**
 
 [View the 15 slides](presentation/walmart-m5.pdf) · [Read the report](reports/project-report.pdf) · [Open the notebook](retail-demand.ipynb) · [Explore the charts](reports/results-guide.pdf)
 
